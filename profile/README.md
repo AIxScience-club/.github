@@ -6,7 +6,7 @@
 
 We connect researchers across labs to apply AI to scientific questions, and to develop, adapt, and evaluate AI models for science. Open to students, postdocs, staff scientists, and everyone at all AI experience levels.
 
-🌐 [aixscience-club.github.io](https://aixscience-club.github.io) · 💬 [Join our Slack](https://join.slack.com/t/research-aihq/shared_invite/zt-41dq1ghv7-vl77au444N1n3RqX02iuhA) · 📬 Mailing list: _TBA_ · 🔗 LinkedIn: _TBA_
+🌐 [aixscience-club.github.io](https://aixscience-club.github.io) · 💬 [Join our Slack](https://join.slack.com/t/research-aihq/shared_invite/zt-41dq1ghv7-vl77au444N1n3RqX02iuhA) · 📬 [Mailing list](https://docs.google.com/document/d/14BZiPeVv2VCPxTmWlF8epDjAgJpd_qgLrv3AsADxeok/edit?tab=t.3ggtloz2ck5b) · 🔗 [LinkedIn](https://www.linkedin.com/company/scripps-ai-x-science-student-club/)
 
 ---
 
